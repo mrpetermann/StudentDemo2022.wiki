@@ -4,3 +4,8 @@ This is the 2022-23 version of the StudentDemo. This is a demonstration project 
 Individual 'releases' can be found on this repository and line up with student deliverables organized by unit according to the AP Board.
 
 This project is in live development and actively maintained.
+
+## Goals of the project:
+- Create a unified model of student data
+- Assess student learning through code-oriented practices
+- Utilize mechanics critical for AP Test success
